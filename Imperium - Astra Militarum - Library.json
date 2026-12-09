@@ -17358,11 +17358,14 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Logistics Points", "typeId": "04b1-67f7-48cb-4f1f", "value": 0},
           {"name": "Commendation Points", "typeId": "e969-59de-fdb7-7c4e", "value": 0}
         ],
@@ -17622,7 +17625,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -21365,12 +21368,14 @@
           {"id": "7ef6-c8ae-814f-ff59", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 260},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 245},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Logistics Points", "typeId": "04b1-67f7-48cb-4f1f", "value": 0},
           {"name": "Commendation Points", "typeId": "e969-59de-fdb7-7c4e", "value": 0}
         ],
@@ -24441,7 +24446,7 @@
           {"id": "ce80-784d-5dcb-cdbd", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 195},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -26012,7 +26017,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -26462,31 +26467,6 @@
             "type": "set",
             "value": true,
             "conditions": [{"childId": "b0ae-12a5-c84-ea45", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2,
-                    "conditions": [
-                      {"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "before", "value": 1},
-                      {"childId": "679b-f37f-2388-748", "childName": "Tempestus Scions", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
-                    ]
-                  }
-                ]
-              }
-            ]
           },
           {
             "field": "88ba-54e3-3c8d-6d8f",
@@ -27038,11 +27018,14 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+          {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Logistics Points", "typeId": "04b1-67f7-48cb-4f1f", "value": 0},
           {"name": "Commendation Points", "typeId": "e969-59de-fdb7-7c4e", "value": 0}
         ],
@@ -58144,12 +58127,14 @@
           {"id": "d08c-5a81-5975-0f8c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 290},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 275},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
           {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
           {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+          {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+          {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
           {"name": "Logistics Points", "typeId": "04b1-67f7-48cb-4f1f", "value": 0},
           {"name": "Commendation Points", "typeId": "e969-59de-fdb7-7c4e", "value": 0}
         ],
@@ -67989,9 +67974,9 @@
             "type": "upgrade",
             "categoryLinks": [
               {"name": "Abhuman", "id": "bc58-b9f3-783b-3c22", "hidden": false, "primary": false, "targetId": "7873-27c9-fb42-f020"},
-              {"name": "Priority Assets", "id": "d729-3786-9b50-ac0e", "hidden": false, "primary": false, "targetId": "0936-9767-1cc7-52ae"},
               {"name": "3DP Detachment", "id": "9250-7f0e-30d0-ff4e", "hidden": false, "primary": false, "targetId": "7d80-2de5-816e-9d2b"},
-              {"name": "Purge the Foe", "id": "02bf-b418-2f71-34ab", "hidden": false, "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"}
+              {"name": "Purge the Foe", "id": "02bf-b418-2f71-34ab", "hidden": false, "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"},
+              {"name": "Take and Hold", "id": "66fd-1d75-1536-3809", "hidden": false, "primary": false, "targetId": "1cc1-f11a-4e8f-1bcc"}
             ],
             "constraints": [{"id": "2a32-32ab-6104-6d56", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
@@ -68274,10 +68259,7 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "categoryLinks": [
-              {"name": "Recon", "id": "3cb7-3def-fc70-b812", "hidden": false, "primary": false, "targetId": "b948-759c-4e35-071e"},
-              {"name": "Reconnaissance", "id": "1953-5545-7dc5-bbab", "hidden": false, "primary": false, "targetId": "b4a7-5083-fe94-4d24"}
-            ],
+            "categoryLinks": [{"name": "Reconnaissance", "id": "1953-5545-7dc5-bbab", "hidden": false, "primary": false, "targetId": "b4a7-5083-fe94-4d24"}],
             "constraints": [{"id": "b1f4-3d97-2e5e-c60b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
